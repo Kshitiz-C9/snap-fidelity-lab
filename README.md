@@ -187,10 +187,5 @@ Proposed, not committed: parent/chunk ownership enforcement and strict validatio
 
 **Supervisor:** Mr. Ravinder Singh, Assistant Professor, Department of Computer Science & Engineering, Engineering College Ajmer.
 
-## References
 
-Key sources: Vaswani et al. (2017) *Attention Is All You Need*; Lewis et al. (2020) RAG; Dean & Ghemawat (2008) MapReduce; Roediger & Karpicke (2006); Mayer (2009). The full list is in the project report.
 
-## License
-
-No license has been chosen yet. Add a `LICENSE` file (for example MIT) before others reuse this code.
